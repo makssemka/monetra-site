@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MONETRA — Telegram-бот для учёта личных и семейных финансов. Записывайте доходы и расходы одной фразой, смотрите статистику и графики в мини-приложении. Бесплатно.">
+  <meta name="keywords" content="учёт финансов в Telegram, бот для учёта доходов и расходов, учёт личных финансов, семейный бюджет в Telegram, мини-приложение для учёта денег, траты по категориям, статистика доходов и расходов за месяц, общий бюджет в группе Telegram">
+  <meta name="author" content="MONETRA">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://monetra.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="MONETRA — учёт финансов в Telegram">
+  <meta property="og:description" content="Telegram-бот для учёта личных и семейных финансов. Записывайте доходы и расходы одной фразой, смотрите статистику и графики в мини-приложении. Бесплатно.">
+  <meta property="og:url" content="https://monetra.app/">
+  <meta property="og:site_name" content="MONETRA">
+  <meta property="og:image" content="https://monetra.app/og-image.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MONETRA — учёт финансов в Telegram">
+  <meta name="twitter:description" content="Telegram-бот для учёта личных и семейных финансов. Записывайте доходы и расходы одной фразой. Бесплатно.">
+
+  <title>MONETRA — учёт финансов в Telegram</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Schema.org: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MONETRA",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Telegram",
+    "description": "Telegram-бот для учёта личных и семейных финансов. Записывайте доходы и расходы одной фразой в чате, смотрите статистику и графики в мини-приложении — без таблиц и сложных программ.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+    "featureList": [
+      "Учёт одной фразой в чате",
+      "Мини-приложение с графиками и статистикой",
+      "Личный и семейный учёт",
+      "Гибкие категории доходов и расходов",
+      "Общий бюджет в группе Telegram",
+      "Запись трат за других участников"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo" aria-label="MONETRA — на главную">MONETRA</a>
+      <button type="button" class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#kak-vyglyadit">Как это выглядит</a>
+        <a href="#kak-rabotaet">Как это работает</a>
+        <a href="#dlya-kogo">Для кого</a>
+        <a href="#preimuschestva">Преимущества</a>
+        <a href="#support">Поддержка</a>
+      </nav>
+      <a href="https://t.me/MonetraBot" class="btn btn-primary btn-header-cta" target="_blank" rel="noopener">В Telegram</a>
+    </div>
+    <div class="nav-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="hero-badge">Бесплатно · Без установки</span>
+        <h1 id="hero-heading" class="hero-title">Учёт финансов в Telegram — без таблиц и лишних приложений</h1>
+        <p class="hero-subtitle">MONETRA запоминает ваши доходы и расходы по одной фразе в чате и показывает статистику и графики в удобном мини-приложении.</p>
+        <a href="https://t.me/MonetraBot" class="btn btn-cta" target="_blank" rel="noopener">Начать в Telegram</a>
+      </div>
+      <div class="hero-visual">
+        <div class="mockup mockup-chat">
+          <div class="mockup-header">MONETRA</div>
+          <div class="mockup-msg mockup-msg-user">500 кафе</div>
+          <div class="mockup-msg mockup-msg-bot">Выберите категорию: <span class="mockup-btns">Продукты · Транспорт · Кафе</span></div>
+        </div>
+        <div class="mockup mockup-app">
+          <div class="mockup-header">Остаток за месяц</div>
+          <div class="mockup-chart"></div>
+          <div class="mockup-legend">Доходы · Расходы · По категориям</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kak-vyglyadit" class="section preview" aria-labelledby="preview-heading">
+      <div class="container">
+        <h2 id="preview-heading" class="section-title">Как это выглядит</h2>
+        <p class="section-intro">Пишете в чат — бот запоминает. Открываете мини-приложение — видите остаток и графики.</p>
+        <div class="preview-grid">
+          <figure class="preview-card">
+            <div class="preview-frame preview-frame-chat">
+              <div class="preview-chat-line you">500 кафе</div>
+              <div class="preview-chat-line bot">Выберите категорию</div>
+              <div class="preview-chat-line you">+10000 зарплата</div>
+              <div class="preview-chat-line bot">Сохранено. Категория: Зарплата</div>
+            </div>
+            <figcaption>Чат с ботом — одна фраза и запись учтена</figcaption>
+          </figure>
+          <figure class="preview-card">
+            <div class="preview-frame preview-frame-app">
+              <div class="preview-app-bar"><span>Остаток</span><strong>+24 500 ₽</strong></div>
+              <div class="preview-app-chart"></div>
+              <div class="preview-app-cats">Продукты · Транспорт · Кафе · Развлечения</div>
+            </div>
+            <figcaption>Мини-приложение — графики и статистика за месяц</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="problems section" aria-labelledby="problems-heading">
+      <div class="container">
+        <h2 id="problems-heading" class="section-title">Что решает MONETRA</h2>
+        <p class="section-intro">Бот для учёта доходов и расходов в Telegram решает типичные проблемы с учётом личных финансов.</p>
+        <ul class="problems-list">
+          <li class="problem-item">
+            <span class="problem-icon" aria-hidden="true">⏱</span>
+            <strong>Нет времени вести учёт.</strong> Записал в чат «500 кафе» или «+10000 зарплата» — бот сохранил и спросил категорию. Не нужно открывать приложение или таблицу.
+          </li>
+          <li class="problem-item">
+            <span class="problem-icon" aria-hidden="true">📊</span>
+            <strong>Забываю, куда ушли деньги.</strong> Вся статистика доходов и расходов за месяц в одном месте: остаток, разбивка по категориям, график прогресса. Мини-приложение открывается прямо из Telegram.
+          </li>
+          <li class="problem-item">
+            <span class="problem-icon" aria-hidden="true">👥</span>
+            <strong>Семья или соседи ведут общий бюджет.</strong> В групповом чате можно записывать траты за себя и за других (@username 500), смотреть, кто сколько внёс и потратил (команда /who).
+          </li>
+          <li class="problem-item">
+            <span class="problem-icon" aria-hidden="true">⚙</span>
+            <strong>Разные валюты и категории.</strong> В настройках мини-приложения — своя валюта и свои категории доходов и расходов для каждого чата (личный или группа).
+          </li>
+          <li class="problem-item">
+            <span class="problem-icon" aria-hidden="true">↩</span>
+            <strong>Ошибка в последней записи.</strong> Одна команда «Удалить» — последняя запись отменена, без поиска по истории.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="kak-rabotaet" class="section how" aria-labelledby="how-heading">
+      <div class="container">
+        <h2 id="how-heading" class="section-title">Как это работает</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <strong>Пишете в чат</strong> — «500 кафе» или «+10000 зарплата».
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <strong>Выбираете категорию</strong> — одним нажатием в ответе бота.
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <strong>Смотрите итоги</strong> — остаток, графики и список операций в мини-приложении по команде /open.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="preimuschestva" class="section features" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading" class="section-title">Преимущества</h2>
+        <ul class="features-grid">
+          <li><strong>Учёт одной фразой</strong> — не нужно заходить в приложение: написал в Telegram и запись уже учтена.</li>
+          <li><strong>Мини-приложение внутри Telegram</strong> — графики, остаток и настройки открываются по /open без перехода в браузер.</li>
+          <li><strong>Личный и семейный учёт</strong> — один бот и для себя, и для общей кассы с друзьями или семьёй.</li>
+          <li><strong>Гибкие категории</strong> — стандартный набор плюс свои категории в настройках мини-приложения.</li>
+          <li><strong>Понятная аналитика</strong> — прогресс за месяц (линейный график), круговая диаграмма по категориям, список последних операций.</li>
+          <li><strong>Мультичат</strong> — разные балансы и категории для личного чата и для каждой группы.</li>
+          <li><strong>Запись за другого в группе</strong> — один человек может вносить траты и доходы за других участников (@username сумма).</li>
+          <li><strong>Без лишних установок</strong> — всё в Telegram, подходит для мобильных и десктопа.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="dlya-kogo" class="section audience" aria-labelledby="audience-heading">
+      <div class="container">
+        <h2 id="audience-heading" class="section-title">Для кого</h2>
+        <div class="audience-cards">
+          <article class="audience-card">
+            <h3>Для себя</h3>
+            <p>Личный учёт доходов и расходов с категориями и графиками. Траты по категориям, статистика за месяц — всё в одном мини-приложении для учёта денег.</p>
+          </article>
+          <article class="audience-card">
+            <h3>Для семьи и друзей</h3>
+            <p>Общий чат с ботом: кто сколько внёс и потратил, запись за другого (@username сумма). Семейный бюджет в Telegram без таблиц.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section support" aria-labelledby="support-heading">
+      <div class="container">
+        <h2 id="support-heading" class="section-title">Поддержка</h2>
+        <p>По вопросам работы бота и мини-приложения — чат поддержки MONETRA.</p>
+        <a href="https://t.me/smartfin_support" class="btn btn-secondary" target="_blank" rel="noopener">Написать в поддержку</a>
+      </div>
+    </section>
+
+    <section class="cta-bottom">
+      <div class="container">
+        <h2 class="cta-title">Начните вести учёт финансов в Telegram</h2>
+        <a href="https://t.me/MonetraBot" class="btn btn-cta" target="_blank" rel="noopener">Начать в Telegram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>MONETRA — бот для учёта доходов и расходов в Telegram. Учёт личных финансов и семейный бюджет без таблиц.</p>
+      <p class="footer-links">
+        <a href="https://t.me/MonetraBot" target="_blank" rel="noopener">Бот в Telegram</a>
+        <a href="https://t.me/smartfin_support" target="_blank" rel="noopener">Поддержка</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    (function() {
+      var toggle = document.querySelector('.nav-toggle');
+      var nav = document.querySelector('.nav');
+      var overlay = document.querySelector('.nav-overlay');
+      if (!toggle || !nav) return;
+      function open() {
+        nav.classList.add('nav-open');
+        overlay.classList.add('nav-overlay-visible');
+        toggle.setAttribute('aria-expanded', 'true');
+        toggle.setAttribute('aria-label', 'Закрыть меню');
+      }
+      function close() {
+        nav.classList.remove('nav-open');
+        overlay.classList.remove('nav-overlay-visible');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Открыть меню');
+      }
+      toggle.addEventListener('click', function() {
+        if (nav.classList.contains('nav-open')) close(); else open();
+      });
+      overlay.addEventListener('click', close);
+      nav.querySelectorAll('a').forEach(function(a) { a.addEventListener('click', close); });
+    })();
+  </script>
+</body>
+</html>
