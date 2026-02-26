@@ -52,7 +52,7 @@ python -m http.server 8000
 ## Перед публикацией
 
 1. **Домен:** замените `https://monetra.app/` в `index.html` (canonical, og:url), в `sitemap.xml` и `robots.txt` на ваш реальный домен.
-2. **Ссылка на бота:** в `index.html` стоит `https://t.me/MonetraBot` — замените на ссылку вашего бота.
+2. **Ссылка на бота:** в `index.html` указан `https://t.me/AISmartFin_bot`.
 3. **Картинка для соцсетей:** положите `og-image.png` (рекомендуемый размер 1200×630) в корень сайта или обновите `og:image` в `index.html`.
 
 ## Структура
