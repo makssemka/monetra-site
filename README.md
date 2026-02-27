@@ -1,4 +1,4 @@
-# MONETRA — сайт бота для учёта финансов в Telegram
+# SmartFin — сайт бота для учёта финансов в Telegram
 
 Лендинг с SEO-оптимизацией под органический трафик (запросы вроде «учёт финансов», «бот для учёта доходов и расходов»).
 
@@ -30,7 +30,7 @@ python -m http.server 8000
    ```bash
    git init
    git add index.html styles.css robots.txt sitemap.xml README.md .gitignore
-   git commit -m "MONETRA landing"
+   git commit -m "SmartFin landing"
    git branch -M main
    git remote add origin https://github.com/ВАШ_USERNAME/ИМЯ_РЕПО.git
    git push -u origin main
